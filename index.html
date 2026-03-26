@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare Pro – Leading Hospital Management System</title>
+  <meta name="description" content="World-class healthcare with expert doctors, advanced treatments, and compassionate care. Book your appointment online." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- Favicon emoji shortcut -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <nav class="navbar" id="mainNav">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏥</div>
+        <div class="nav-logo-text">Medi<span>Care</span></div>
+      </a>
+
+      <!-- Navigation links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- CTA buttons -->
+      <div class="nav-cta" id="navCta">
+        <a href="tel:+15551234567" class="btn btn-outline" style="padding:10px 20px;font-size:0.85rem">
+          📞 Emergency
+        </a>
+        <a href="appointment.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem">
+          Book Now
+        </a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: Text content -->
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="hero-tag-dot"></span>
+            Now accepting new patients — 2024
+          </div>
+
+          <h1 class="hero-title">
+            Your Health,<br />
+            Our <em>Priority</em><br />
+            Always.
+          </h1>
+
+          <p class="hero-desc">
+            Expert medical care with compassion. Our team of 50+ specialized doctors
+            is committed to providing world-class healthcare tailored to you and your family.
+          </p>
+
+          <div class="hero-actions">
+            <a href="appointment.html" class="btn btn-primary">
+              📅 Book Appointment
+            </a>
+            <a href="doctors.html" class="btn btn-outline">
+              Meet Our Doctors →
+            </a>
+          </div>
+
+          <!-- Stats row -->
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-value" data-count="15000">0</div>
+              <div class="hero-stat-label">Patients Treated</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value" data-count="50">0</div>
+              <div class="hero-stat-label">Expert Doctors</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value" data-count="20">0</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Visual card -->
+        <div class="hero-visual">
+          <div class="hero-card-main">
+            <!-- Placeholder for doctor image -->
+            <div class="hero-doctor-img">👨‍⚕️</div>
+            <div style="margin-top:20px;padding:0 8px">
+              <h3 style="font-size:1.1rem;font-weight:700;color:var(--text-dark)">Dr. Sarah Mitchell</h3>
+              <p style="font-size:0.85rem;color:var(--text-light);margin-top:4px">Chief Medical Officer</p>
+              <p style="font-size:0.85rem;color:var(--text-mid);margin-top:10px;line-height:1.6">
+                "We believe every patient deserves not just treatment, but genuine care and respect."
+              </p>
+            </div>
+          </div>
+
+          <!-- Floating stat badges -->
+          <div class="badge-float badge-float-1">
+            <div class="badge-icon">⭐</div>
+            <div class="badge-text">
+              <strong>4.9/5 Rating</strong>
+              <span>2,400+ reviews</span>
+            </div>
+          </div>
+
+          <div class="badge-float badge-float-2">
+            <div class="badge-icon">✅</div>
+            <div class="badge-text">
+              <strong>NABH Accredited</strong>
+              <span>Certified Excellence</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES OVERVIEW (6 key services)
+       ============================================================ -->
+  <section class="services section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2 class="section-title">Comprehensive Healthcare Under One Roof</h2>
+        <p class="section-subtitle">From preventive care to advanced surgery, we provide a full spectrum of medical services.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service cards — each card reveals with staggered delay -->
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">❤️</div>
+          <h3 class="service-title">Cardiology</h3>
+          <p class="service-desc">Advanced heart care including angioplasty, bypass surgery, and cardiac rehabilitation programs.</p>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">🧠</div>
+          <h3 class="service-title">Neurology</h3>
+          <p class="service-desc">Expert diagnosis and treatment of neurological conditions including stroke, epilepsy, and Parkinson's disease.</p>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">🦴</div>
+          <h3 class="service-title">Orthopedics</h3>
+          <p class="service-desc">Joint replacement, sports injuries, and spine care with minimally invasive surgical techniques.</p>
+        </div>
+        <div class="service-card reveal" data-delay="300">
+          <div class="service-icon">👶</div>
+          <h3 class="service-title">Pediatrics</h3>
+          <p class="service-desc">Specialized children's healthcare from newborns to adolescents, including vaccines and growth monitoring.</p>
+        </div>
+        <div class="service-card reveal" data-delay="400">
+          <div class="service-icon">🔬</div>
+          <h3 class="service-title">Oncology</h3>
+          <p class="service-desc">Comprehensive cancer care including chemotherapy, radiation therapy, and targeted treatment plans.</p>
+        </div>
+        <div class="service-card reveal" data-delay="500">
+          <div class="service-icon">🩺</div>
+          <h3 class="service-title">General Surgery</h3>
+          <p class="service-desc">Laparoscopic and open surgical procedures performed by experienced surgeons with state-of-the-art equipment.</p>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:48px" class="reveal">
+        <a href="services.html" class="btn btn-outline">View All Services →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURED DOCTORS (homepage preview)
+       ============================================================ -->
+  <section class="doctors section-padding" id="doctors">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Medical Team</span>
+        <h2 class="section-title">Meet Our Expert Doctors</h2>
+        <p class="section-subtitle">Board-certified specialists dedicated to your health and wellbeing.</p>
+      </div>
+
+      <div class="doctors-grid">
+        <!-- Doctor Card 1 -->
+        <div class="doctor-card reveal" data-delay="0">
+          <div class="doctor-card-img">👨‍⚕️
+            <span class="doctor-specialty-badge">Cardiologist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. James Harrison</h3>
+            <p class="doctor-title">MBBS, MD – Cardiology, FRCS</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">⭐</span> 4.9
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">🏥</span> 15 yrs exp.
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">👥</span> 3,200+ patients
+              </div>
+            </div>
+            <a href="appointment.html?doctor=1" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Doctor Card 2 -->
+        <div class="doctor-card reveal" data-delay="100">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#f0f4ff,#d1d9ff)">👩‍⚕️
+            <span class="doctor-specialty-badge">Neurologist</span>
+          </div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Priya Sharma</h3>
+            <p class="doctor-title">MBBS, DM – Neurology, FAAN</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">⭐</span> 4.8
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">🏥</span> 12 yrs exp.
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">👥</span> 2,800+ patients
+              </div>
+            </div>
+            <a href="appointment.html?doctor=2" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Doctor Card 3 -->
+        <div class="doctor-card reveal" data-delay="200">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fff7ed,#fed7aa)">🧑‍⚕️
+            <span class="doctor-specialty-badge">Orthopedic</span>
+          </div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Robert Chen</h3>
+            <p class="doctor-title">MBBS, MS – Orthopedics, FACS</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">⭐</span> 4.9
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">🏥</span> 18 yrs exp.
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">👥</span> 4,100+ patients
+              </div>
+            </div>
+            <a href="appointment.html?doctor=3" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <!-- Doctor Card 4 -->
+        <div class="doctor-card reveal" data-delay="300">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fdf4ff,#e9d5ff)">👩‍⚕️
+            <span class="doctor-specialty-badge">Pediatrician</span>
+          </div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Emily Watson</h3>
+            <p class="doctor-title">MBBS, DCH – Pediatrics, FAAP</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">⭐</span> 5.0
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">🏥</span> 10 yrs exp.
+              </div>
+              <div class="doctor-meta-item">
+                <span class="doctor-meta-icon">👥</span> 2,500+ patients
+              </div>
+            </div>
+            <a href="appointment.html?doctor=4" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:48px" class="reveal">
+        <a href="doctors.html" class="btn btn-primary">View All 50+ Doctors →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY CHOOSE US
+       ============================================================ -->
+  <section class="why-us section-padding">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Healthcare You Can Trust</h2>
+        <p class="section-subtitle">We combine cutting-edge technology with compassionate care.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal" data-delay="0">
+          <div class="why-card-icon">🏆</div>
+          <h3 class="why-card-title">Award-Winning Care</h3>
+          <p class="why-card-text">Recognized as Best Hospital 5 years in a row by the National Health Excellence Awards.</p>
+        </div>
+        <div class="why-card reveal" data-delay="100">
+          <div class="why-card-icon">🔬</div>
+          <h3 class="why-card-title">Advanced Technology</h3>
+          <p class="why-card-text">State-of-the-art MRI, robotic surgery, and AI-assisted diagnostics for precise treatments.</p>
+        </div>
+        <div class="why-card reveal" data-delay="200">
+          <div class="why-card-icon">⏰</div>
+          <h3 class="why-card-title">24/7 Emergency</h3>
+          <p class="why-card-text">Round-the-clock emergency services with a response team always ready to help.</p>
+        </div>
+        <div class="why-card reveal" data-delay="300">
+          <div class="why-card-icon">💚</div>
+          <h3 class="why-card-title">Patient-First Approach</h3>
+          <p class="why-card-text">Every decision we make centers on what's best for you — medically and personally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       QUICK APPOINTMENT FORM (inline on homepage)
+       ============================================================ -->
+  <section class="appointment section-padding" id="appointment">
+    <div class="container">
+      <div class="appointment-grid">
+
+        <!-- Left info -->
+        <div class="appointment-info reveal">
+          <span class="section-tag">Book Appointment</span>
+          <h2>Schedule Your Visit in Minutes</h2>
+          <p>Our streamlined booking system makes it easy to choose your doctor, pick a time, and confirm — all online, 24/7.</p>
+          <div class="appointment-features">
+            <div class="appt-feature">
+              <div class="appt-feature-icon">📅</div>
+              <div class="appt-feature-text">
+                <strong>Instant Confirmation</strong>
+                <span>Receive immediate booking confirmation via email</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon">🔔</div>
+              <div class="appt-feature-text">
+                <strong>SMS Reminders</strong>
+                <span>Get reminded 24 hours before your appointment</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon">🔄</div>
+              <div class="appt-feature-text">
+                <strong>Easy Rescheduling</strong>
+                <span>Change or cancel up to 24 hours before the visit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right form card -->
+        <div class="appointment-form-card reveal" data-delay="150">
+          <h3 class="form-title">Book Your Appointment</h3>
+
+          <!-- Confirmation message (shown after successful booking) -->
+          <div id="confirmationMsg" class="confirmation-msg">
+            <div class="confirm-icon">🎉</div>
+            <h3 class="confirm-title">Appointment Confirmed!</h3>
+            <p class="confirm-text">
+              Dear <strong id="confirmName"></strong>, your appointment is confirmed for
+              <strong id="confirmDate"></strong>.<br />
+              Reference: <strong id="confirmRef"></strong><br />
+              You'll receive a confirmation email shortly.
+            </p>
+            <a href="appointment.html" class="btn btn-primary" style="margin-top:20px">Book Another</a>
+          </div>
+
+          <!-- The actual booking form -->
+          <form id="appointmentForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Full Name <span>*</span></label>
+                <input type="text" name="patient_name" class="form-input" placeholder="John Smith" />
+                <div class="form-error" id="error_patient_name"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone <span>*</span></label>
+                <input type="tel" name="patient_phone" class="form-input" placeholder="+1 (555) 000-0000" />
+                <div class="form-error" id="error_patient_phone"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Email Address <span>*</span></label>
+              <input type="email" name="patient_email" class="form-input" placeholder="you@example.com" />
+              <div class="form-error" id="error_patient_email"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Select Doctor <span>*</span></label>
+              <select name="doctor_id" class="form-select">
+                <option value="">-- Choose a Doctor --</option>
+                <option value="1">Dr. James Harrison – Cardiologist</option>
+                <option value="2">Dr. Priya Sharma – Neurologist</option>
+                <option value="3">Dr. Robert Chen – Orthopedic</option>
+                <option value="4">Dr. Emily Watson – Pediatrician</option>
+                <option value="5">Dr. Michael Torres – Oncologist</option>
+                <option value="6">Dr. Amira Patel – General Surgeon</option>
+              </select>
+              <div class="form-error" id="error_doctor_id"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Date <span>*</span></label>
+                <input type="date" name="appointment_date" class="form-input" />
+                <div class="form-error" id="error_appointment_date"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Time Slot <span>*</span></label>
+                <select name="appointment_time" class="form-select">
+                  <option value="">-- Select Time --</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>04:00 PM</option>
+                  <option>05:00 PM</option>
+                </select>
+                <div class="form-error" id="error_appointment_time"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Message / Symptoms</label>
+              <textarea name="message" class="form-textarea" placeholder="Brief description of your concern..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              📅 Confirm Appointment
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">🏥</div>
+            <div class="nav-logo-text">Medi<span>Care</span></div>
+          </div>
+          <p>Providing exceptional healthcare since 2004. Accredited, trusted, and patient-centered care for every individual and family.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social" aria-label="Facebook">f</a>
+            <a href="#" class="footer-social" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer-social" aria-label="Instagram">📷</a>
+            <a href="#" class="footer-social" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services links -->
+        <div>
+          <h4 class="footer-col-title">Departments</h4>
+          <ul class="footer-links">
+            <li><a href="#">Cardiology</a></li>
+            <li><a href="#">Neurology</a></li>
+            <li><a href="#">Orthopedics</a></li>
+            <li><a href="#">Pediatrics</a></li>
+            <li><a href="#">Oncology</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact info -->
+        <div>
+          <h4 class="footer-col-title">Contact Us</h4>
+          <ul class="footer-links">
+            <li>📍 123 Health Avenue, MediCity CA</li>
+            <li>📞 +1 (555) 123-4567</li>
+            <li>📧 info@medicare-pro.com</li>
+            <li>⏰ Mon–Sat: 8 AM – 8 PM</li>
+            <li>🚨 Emergency: 24/7</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 MediCare Pro. All rights reserved.</p>
+        <p>Built with ❤️ for better healthcare.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       AI CHATBOT WIDGET
+       ============================================================ -->
+  <!-- Toggle button (floating bottom-right) -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open Chat Assistant">
+    💬
+  </button>
+
+  <!-- Chat window -->
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info">
+        <div class="chatbot-avatar">🤖</div>
+        <div class="chatbot-header-text">
+          <strong>MediAssist AI</strong>
+          <span>● Online — here to help</span>
+        </div>
+      </div>
+      <button class="chatbot-close" id="chatbotClose" aria-label="Close">✕</button>
+    </div>
+
+    <!-- Chat message history -->
+    <div class="chatbot-messages" id="chatMessages">
+      <!-- Initial welcome message from bot -->
+      <div class="chat-message bot">
+        <div class="chat-bubble">
+          👋 Hi! I'm <strong>MediAssist</strong>, your AI health guide.<br />
+          I can help you with appointments, doctor info, services, and more. How can I help?
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick reply suggestion buttons -->
+    <div class="chat-quick-replies">
+      <button class="quick-reply">Book appointment</button>
+      <button class="quick-reply">Find a doctor</button>
+      <button class="quick-reply">Opening hours</button>
+      <button class="quick-reply">Emergency</button>
+    </div>
+
+    <!-- Message input area -->
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" placeholder="Type your message..." />
+      <button class="chatbot-send" id="chatSend" aria-label="Send">→</button>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

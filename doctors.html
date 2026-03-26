@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Doctors – MediCare Pro</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏥</div>
+        <div class="nav-logo-text">Medi<span>Care</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="doctors.html" class="nav-link active">Doctors</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-cta" id="navCta">
+        <a href="appointment.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem">Book Now</a>
+      </div>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-tag">Medical Team</span>
+      <h1 class="page-hero-title">Our Expert Doctors</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Doctors</span></div>
+    </div>
+  </div>
+
+  <!-- DOCTORS SECTION with search -->
+  <section class="doctors section-padding" style="background:white">
+    <div class="container">
+
+      <!-- Search bar -->
+      <div class="doctor-search-wrap reveal">
+        <input type="text" id="doctorSearch" placeholder="Search by name or specialty…" />
+        <span class="search-icon">🔍</span>
+      </div>
+
+      <!-- No results message (hidden by default) -->
+      <div id="noResults" style="display:none;text-align:center;padding:40px;color:var(--text-light)">
+        <p style="font-size:2rem;margin-bottom:12px">🔍</p>
+        <p>No doctors found matching your search. Try a different name or specialty.</p>
+      </div>
+
+      <div class="doctors-grid" id="doctorsGrid">
+
+        <!-- Doctor cards — 8 doctors shown -->
+        <div class="doctor-card reveal" data-delay="0">
+          <div class="doctor-card-img">👨‍⚕️<span class="doctor-specialty-badge">Cardiologist</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. James Harrison</h3>
+            <p class="doctor-title">MBBS, MD – Cardiology, FRCS</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.9</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 15 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=1" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="100">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#f0f4ff,#d1d9ff)">👩‍⚕️<span class="doctor-specialty-badge">Neurologist</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Priya Sharma</h3>
+            <p class="doctor-title">MBBS, DM – Neurology, FAAN</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.8</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 12 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=2" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="200">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fff7ed,#fed7aa)">🧑‍⚕️<span class="doctor-specialty-badge">Orthopedic</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Robert Chen</h3>
+            <p class="doctor-title">MBBS, MS – Orthopedics, FACS</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.9</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 18 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=3" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="300">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fdf4ff,#e9d5ff)">👩‍⚕️<span class="doctor-specialty-badge">Pediatrician</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Emily Watson</h3>
+            <p class="doctor-title">MBBS, DCH – Pediatrics, FAAP</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 5.0</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 10 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=4" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="400">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fff1f2,#fecdd3)">👨‍⚕️<span class="doctor-specialty-badge">Oncologist</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Michael Torres</h3>
+            <p class="doctor-title">MBBS, DM – Medical Oncology</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.7</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 14 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=5" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="500">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#ecfdf5,#a7f3d0)">👩‍⚕️<span class="doctor-specialty-badge">General Surgeon</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Amira Patel</h3>
+            <p class="doctor-title">MBBS, MS – General Surgery</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.8</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 11 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=6" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="600">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#eff6ff,#bfdbfe)">👨‍⚕️<span class="doctor-specialty-badge">Psychiatrist</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. David Kim</h3>
+            <p class="doctor-title">MBBS, MD – Psychiatry, FAPA</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.9</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 9 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=7" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-card reveal" data-delay="700">
+          <div class="doctor-card-img" style="background:linear-gradient(135deg,#fefce8,#fef08a)">👩‍⚕️<span class="doctor-specialty-badge">Dermatologist</span></div>
+          <div class="doctor-card-body">
+            <h3 class="doctor-name">Dr. Sofia Russo</h3>
+            <p class="doctor-title">MBBS, MD – Dermatology</p>
+            <div class="doctor-meta">
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">⭐</span> 4.8</div>
+              <div class="doctor-meta-item"><span class="doctor-meta-icon">🏥</span> 8 yrs</div>
+            </div>
+            <a href="appointment.html?doctor=8" class="doctor-card-btn">Book Appointment</a>
+          </div>
+        </div>
+
+      </div><!-- /doctors-grid -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <p>© 2024 MediCare Pro. All rights reserved.</p>
+        <p><a href="index.html" style="color:var(--accent)">← Back to Home</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info">
+        <div class="chatbot-avatar">🤖</div>
+        <div class="chatbot-header-text"><strong>MediAssist AI</strong><span>● Online</span></div>
+      </div>
+      <button class="chatbot-close" id="chatbotClose">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-message bot"><div class="chat-bubble">👋 Need help finding a doctor? Just ask me anything!</div></div>
+    </div>
+    <div class="chat-quick-replies">
+      <button class="quick-reply">Cardiologist</button>
+      <button class="quick-reply">Pediatrician</button>
+      <button class="quick-reply">Book appointment</button>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" placeholder="Ask about doctors..." />
+      <button class="chatbot-send" id="chatSend">→</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

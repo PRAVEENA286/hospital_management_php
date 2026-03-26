@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment – MediCare Pro</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏥</div>
+        <div class="nav-logo-text">Medi<span>Care</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="appointment.html" class="nav-link active">Appointment</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-cta" id="navCta">
+        <a href="tel:+15551234567" class="btn btn-outline" style="padding:10px 20px;font-size:0.85rem">📞 Emergency</a>
+      </div>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-tag">Online Booking</span>
+      <h1 class="page-hero-title">Book an Appointment</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Appointment</span></div>
+    </div>
+  </div>
+
+  <!-- APPOINTMENT SECTION -->
+  <section class="appointment section-padding">
+    <div class="container">
+      <div class="appointment-grid">
+
+        <!-- Left info -->
+        <div class="appointment-info reveal">
+          <span class="section-tag">Schedule Visit</span>
+          <h2>Book Your Consultation Easily</h2>
+          <p>Choose your specialist, select a convenient date and time, and confirm your booking. Our team will reach out to confirm your appointment within 30 minutes.</p>
+
+          <div class="appointment-features">
+            <div class="appt-feature">
+              <div class="appt-feature-icon">🩺</div>
+              <div class="appt-feature-text">
+                <strong>50+ Specialists Available</strong>
+                <span>Across all major medical departments</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon">📅</div>
+              <div class="appt-feature-text">
+                <strong>Flexible Scheduling</strong>
+                <span>Morning, afternoon and evening slots</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon">✅</div>
+              <div class="appt-feature-text">
+                <strong>Instant Confirmation</strong>
+                <span>Email and SMS notification after booking</span>
+              </div>
+            </div>
+            <div class="appt-feature">
+              <div class="appt-feature-icon">💳</div>
+              <div class="appt-feature-text">
+                <strong>All Insurance Plans Accepted</strong>
+                <span>Cashless facility for major insurers</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Emergency box -->
+          <div style="margin-top:40px;padding:24px;background:rgba(239,68,68,0.05);border:1px solid rgba(239,68,68,0.2);border-radius:var(--radius-md)">
+            <h4 style="color:#dc2626;font-size:1rem;margin-bottom:8px">🚨 Medical Emergency?</h4>
+            <p style="font-size:0.88rem;color:var(--text-mid);margin-bottom:14px">Don't wait — call our emergency line immediately for life-threatening situations.</p>
+            <a href="tel:+15551234567" class="btn" style="background:#ef4444;color:white;padding:12px 24px;font-size:0.9rem">
+              📞 Call Emergency: +1 (555) 123-4567
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Booking form -->
+        <div class="appointment-form-card reveal" data-delay="150">
+          <h3 class="form-title">📅 Fill in Your Details</h3>
+
+          <!-- Success confirmation message -->
+          <div id="confirmationMsg" class="confirmation-msg">
+            <div class="confirm-icon">🎉</div>
+            <h3 class="confirm-title">Appointment Confirmed!</h3>
+            <p class="confirm-text">
+              Dear <strong id="confirmName">Patient</strong>, your appointment has been successfully booked for
+              <strong id="confirmDate">your selected date</strong>.<br /><br />
+              Your reference number: <strong id="confirmRef">#000000</strong><br /><br />
+              A confirmation email has been sent. Our team will contact you within 30 minutes.
+            </p>
+            <div style="display:flex;gap:12px;justify-content:center;margin-top:24px">
+              <a href="appointment.html" class="btn btn-primary">Book Another</a>
+              <a href="index.html" class="btn btn-outline">← Back to Home</a>
+            </div>
+          </div>
+
+          <!-- Appointment form -->
+          <form id="appointmentForm" novalidate>
+            <!-- Hidden field to identify form source -->
+            <input type="hidden" name="form_source" value="appointment_page" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Full Name <span>*</span></label>
+                <input type="text" name="patient_name" class="form-input" placeholder="Your full name" />
+                <div class="form-error" id="error_patient_name"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Age</label>
+                <input type="number" name="patient_age" class="form-input" placeholder="Your age" min="1" max="120" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email <span>*</span></label>
+                <input type="email" name="patient_email" class="form-input" placeholder="you@email.com" />
+                <div class="form-error" id="error_patient_email"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone <span>*</span></label>
+                <input type="tel" name="patient_phone" class="form-input" placeholder="+1 (555) 000-0000" />
+                <div class="form-error" id="error_patient_phone"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Gender</label>
+              <select name="gender" class="form-select">
+                <option value="">-- Select Gender --</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Select Doctor / Department <span>*</span></label>
+              <select name="doctor_id" class="form-select" id="doctorSelect">
+                <option value="">-- Choose a Doctor --</option>
+                <option value="1">Dr. James Harrison – Cardiology</option>
+                <option value="2">Dr. Priya Sharma – Neurology</option>
+                <option value="3">Dr. Robert Chen – Orthopedics</option>
+                <option value="4">Dr. Emily Watson – Pediatrics</option>
+                <option value="5">Dr. Michael Torres – Oncology</option>
+                <option value="6">Dr. Amira Patel – General Surgery</option>
+                <option value="7">Dr. David Kim – Psychiatry</option>
+                <option value="8">Dr. Sofia Russo – Dermatology</option>
+              </select>
+              <div class="form-error" id="error_doctor_id"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Preferred Date <span>*</span></label>
+                <input type="date" name="appointment_date" class="form-input" />
+                <div class="form-error" id="error_appointment_date"></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Time Slot <span>*</span></label>
+                <select name="appointment_time" class="form-select">
+                  <option value="">-- Select Time --</option>
+                  <option>09:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>02:00 PM</option>
+                  <option>03:00 PM</option>
+                  <option>04:00 PM</option>
+                  <option>05:00 PM</option>
+                  <option>06:00 PM</option>
+                </select>
+                <div class="form-error" id="error_appointment_time"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Visit Type</label>
+              <select name="visit_type" class="form-select">
+                <option value="consultation">First Consultation</option>
+                <option value="followup">Follow-up Visit</option>
+                <option value="checkup">Routine Check-up</option>
+                <option value="emergency">Urgent Care</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Describe Your Symptoms / Reason</label>
+              <textarea name="message" class="form-textarea" rows="4"
+                placeholder="Please describe your symptoms or reason for visit..."></textarea>
+            </div>
+
+            <!-- Terms agreement -->
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:10px">
+              <input type="checkbox" name="terms" id="terms" style="margin-top:3px;accent-color:var(--primary)" />
+              <label for="terms" style="font-size:0.85rem;color:var(--text-mid);cursor:pointer">
+                I agree to the <a href="#" style="color:var(--primary)">Terms of Service</a> and
+                <a href="#" style="color:var(--primary)">Privacy Policy</a>. I confirm all details provided are accurate.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              📅 Confirm Appointment
+            </button>
+
+            <p style="text-align:center;font-size:0.8rem;color:var(--text-light);margin-top:16px">
+              🔒 Your data is secure and confidential. HIPAA compliant.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <p>© 2024 MediCare Pro. All rights reserved.</p>
+        <p><a href="index.html" style="color:var(--accent)">← Back to Home</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info">
+        <div class="chatbot-avatar">🤖</div>
+        <div class="chatbot-header-text"><strong>MediAssist AI</strong><span>● Online</span></div>
+      </div>
+      <button class="chatbot-close" id="chatbotClose">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-message bot"><div class="chat-bubble">💬 Need help booking? I can guide you through the form or answer any questions!</div></div>
+    </div>
+    <div class="chat-quick-replies">
+      <button class="quick-reply">How to book?</button>
+      <button class="quick-reply">Find a doctor</button>
+      <button class="quick-reply">Insurance info</button>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" placeholder="Ask a question..." />
+      <button class="chatbot-send" id="chatSend">→</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Pre-select doctor if URL has ?doctor=X parameter
+    const urlParams = new URLSearchParams(window.location.search);
+    const doctorParam = urlParams.get('doctor');
+    if (doctorParam) {
+      const sel = document.getElementById('doctorSelect');
+      if (sel) sel.value = doctorParam;
+    }
+  </script>
+</body>
+</html>

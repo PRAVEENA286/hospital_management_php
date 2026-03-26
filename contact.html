@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – MediCare Pro</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🏥</div>
+        <div class="nav-logo-text">Medi<span>Care</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="appointment.html" class="nav-link">Appointment</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-cta" id="navCta">
+        <a href="appointment.html" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem">Book Now</a>
+      </div>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <span class="section-tag">Get in Touch</span>
+      <h1 class="page-hero-title">Contact Us</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Contact</span></div>
+    </div>
+  </div>
+
+  <section class="contact section-padding">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Contact information -->
+        <div class="contact-info reveal">
+          <span class="section-tag">Reach Out</span>
+          <h2>We're Here to Help You</h2>
+          <p>Whether you have questions about services, appointments, or need medical guidance — our team is ready to assist you 24/7.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Hospital Address</div>
+                <div class="contact-item-value">123 Health Avenue, MediCity, CA 94105</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div>
+                <div class="contact-item-label">General Enquiry</div>
+                <div class="contact-item-value">+1 (555) 123-4567</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🚨</div>
+              <div>
+                <div class="contact-item-label">Emergency (24/7)</div>
+                <div class="contact-item-value">+1 (555) 911-HELP</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">info@medicare-pro.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">⏰</div>
+              <div>
+                <div class="contact-item-label">OPD Hours</div>
+                <div class="contact-item-value">Monday – Saturday: 8:00 AM – 8:00 PM</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div style="margin-top:36px;border-radius:var(--radius-md);overflow:hidden;background:var(--border);height:200px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;color:var(--text-light)">
+            📍 Google Maps embed here
+            <!-- In production: replace with iframe from Google Maps Embed API -->
+          </div>
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="contact-form-card reveal" data-delay="150">
+          <h3 class="form-title" style="font-family:var(--font-display);font-size:1.5rem;font-weight:700;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--border)">Send Us a Message</h3>
+
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Your Name <span style="color:#e53e3e">*</span></label>
+                <input type="text" name="contact_name" class="form-input" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email <span style="color:#e53e3e">*</span></label>
+                <input type="email" name="contact_email" class="form-input" placeholder="you@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" name="contact_phone" class="form-input" placeholder="+1 (555) 000-0000" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Subject <span style="color:#e53e3e">*</span></label>
+              <select name="subject" class="form-select" required>
+                <option value="">-- Select Subject --</option>
+                <option>Appointment Query</option>
+                <option>Medical Report Request</option>
+                <option>Billing / Insurance</option>
+                <option>General Feedback</option>
+                <option>Complaint</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Message <span style="color:#e53e3e">*</span></label>
+              <textarea name="contact_message" class="form-textarea" rows="5"
+                placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              ✉️ Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="why-us section-padding" style="padding:60px 0">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-card"><div class="why-card-icon">📞</div><h3 class="why-card-title">24/7 Support</h3><p class="why-card-text">Our helpline is available around the clock for all medical queries.</p></div>
+        <div class="why-card"><div class="why-card-icon">⚡</div><h3 class="why-card-title">Quick Response</h3><p class="why-card-text">We respond to all inquiries within 30 minutes during working hours.</p></div>
+        <div class="why-card"><div class="why-card-icon">🌐</div><h3 class="why-card-title">Multilingual</h3><p class="why-card-text">Staff available in English, Spanish, Mandarin, Hindi, and more.</p></div>
+        <div class="why-card"><div class="why-card-icon">🤝</div><h3 class="why-card-title">Patient Support</h3><p class="why-card-text">Dedicated patient relationship officers to assist with all queries.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <p>© 2024 MediCare Pro. All rights reserved.</p>
+        <p><a href="index.html" style="color:var(--accent)">← Back to Home</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info"><div class="chatbot-avatar">🤖</div><div class="chatbot-header-text"><strong>MediAssist AI</strong><span>● Online</span></div></div>
+      <button class="chatbot-close" id="chatbotClose">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-message bot"><div class="chat-bubble">📍 Want directions or contact info? Just ask!</div></div>
+    </div>
+    <div class="chat-quick-replies">
+      <button class="quick-reply">Location</button><button class="quick-reply">Opening hours</button><button class="quick-reply">Emergency</button>
+    </div>
+    <div class="chatbot-input-area">
+      <input type="text" id="chatInput" placeholder="Ask us anything..." />
+      <button class="chatbot-send" id="chatSend">→</button>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
